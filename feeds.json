@@ -1,0 +1,1353 @@
+{
+ "generated_utc": "2026-12-11T09:52:09+00:00",
+ "generated_paris": "2026-12-11T10:52:09+01:00",
+ "sources": [
+  {
+   "source": "franceinfo",
+   "scale_hint": "France",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "Budget : les deux motions de censure examinées à l'Assemblée nationale, Mathilde Panot estime que le gouvernement doit sa \"survie à la complicité du Rassemblement national\"",
+     "summary": "Le RN a annoncé qu'il ne les voterait pas, après avoir obtenu satisfaction sur l'indexation de l'ensemble des pensions de retraite sur l'inflation.",
+     "published_utc": "2026-12-11T08:46:51+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Derrière le succès de la publicité du loup d'Intermarché, l'appétit commercial dévorant de l'enseigne de grande distribution",
+     "summary": "Une semaine après avoir dévoilé un deuxième spot mettant en scène son animal star, la chaîne de supermarchés a déjà commercialisé plusieurs centaines de milliers de produits dérivés.",
+     "published_utc": "2026-12-11T05:00:44+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+     "summary": "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée.",
+     "published_utc": "2026-12-10T23:13:54+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays",
+     "summary": "Un ancien agent du renseignement intérieur azerbaïdjanais, qui avait révélé des opérations d’assassinat prévues sur le sol français, a été reconduit de force à Bakou, dans la nuit de mardi à mercredi.",
+     "published_utc": "2026-12-11T07:43:03+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "L'IA pourrait dépasser les \"capacités\" des \"meilleurs humains pour des tâches intellectuelles\" d'ici fin 2028, préviennent des économistes d'Anthropic",
+     "summary": "\"Nos chiffres sont incertains et notre modèle (de prévision) pourrait se révéler faux sur plusieurs aspects\", nuance toutefois l'étude.",
+     "published_utc": "2026-12-11T09:38:34+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "Didier Deschamps bientôt de retour sur un banc de touche ? Il assure qu'il est seulement \"en pause\" après son départ de l'équipe de France",
+     "summary": "L'ancien technicien des Bleus s'est confié pour la première fois, jeudi, dans une longue interview au média Kampo, sur son avenir professionnel après la sélection nationale.",
+     "published_utc": "2026-12-11T08:51:17+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "Affaires judiciaires, commission d'enquête sur le 7-Octobre… Quel avenir pour Benyamin Nétanyahou, désormais retourné dans l'opposition en Israël ?",
+     "summary": "L'indéboulonnable chef du Likoud a perdu plus que son poste de Premier ministre, jeudi. La fin d'un cycle, et peut-être le début des ennuis pour lui.",
+     "published_utc": "2026-12-11T08:21:51+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "Emmanuel Macron va présider une cérémonie d'hommage national à Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah",
+     "summary": "Ginette Kolinka, morte mercredi à l'âge de 101 ans, se rendait régulièrement dans les écoles françaises pour partager son histoire et lutter contre l'oubli et la haine.",
+     "published_utc": "2026-12-11T09:13:21+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "\"GTA VI\" sacré jeu vidéo de l'année aux Game Awards, la cérémonie la plus prestigieuse du secteur",
+     "summary": "En 2025, c'est le jeu français \"Clair Obscur: Expedition 33\" qui avait remporté cette récompense.",
+     "published_utc": "2026-12-11T09:21:46+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "\"On a l'œil sur vous\" : la Coordination rurale du Gard met la pression sur les distributeurs en pleine négociations commerciales",
+     "summary": "Le syndicat agricole locale a ciblé des supermarchés dans la nuit de jeudi à vendredi alors que les négociations commerciales avec la grande distribution entre distributeurs et producteurs se tiennent depuis début décembre.",
+     "published_utc": "2026-12-11T09:02:53+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "\"Ce n'est que du blabla, on est toujours en colère\" : des lycéens parisiens toujours mobilisés malgré les annonces du Premier ministre",
+     "summary": "La mobilisation lycéenne s'est poursuivie cette semaine devant certains établissements. Le ministre de l'Education nationale parle d'une \"infime minorité d'élèves\".",
+     "published_utc": "2026-12-11T08:44:46+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "\"On est en ultra-vigilance en permanence\" : comment les parents et la justice tentent de lutter contre le harcèlement en ligne",
+     "summary": "Insultes en ligne, montages photos, adresses dévoilées… Le cyberharcèlement fait des ravages dès le collège, laissant souvent les parents démunis. Face au problème, franceinfo a suivi une opération de sensibilisation dans un collège réalisé par un policier et une greffière de justice.",
+     "published_utc": "2026-12-11T05:56:32+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "En Seine-Maritime, l'enquête pour assassinat classée sans suite après la mort d'un homme de 99 ans dans un Ehpad à Elbeuf",
+     "summary": "Selon une source proche de l'enquête à ICI Normandie, son fils était soupçonné d'avoir débranché son père. Mais l'enquête ouverte pour assassinat a été classée sans suite car l'infraction est insuffisamment caractérisée.",
+     "published_utc": "2026-12-11T08:30:51+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\"",
+     "summary": "Ces frappes sont intervenues quelques heures après la conférence de presse annuelle de Vladimir Poutine, qui n'a fixé ni date ni objectif pour la fin de la guerre.",
+     "published_utc": "2026-12-11T06:36:59+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "\"Ce qui m'angoisse, c'est de potentiellement passer un mois avec des criminels russes\" : il a passé 51 jours en prison en Russie",
+     "summary": "Sofiane Sehili, dans En Immersion, raconte son incarcération en Russie lors d'une tentative de record en ultra-cyclisme. Une aventure incroyable.",
+     "published_utc": "2026-12-11T08:26:13+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "La Région Ile-de-France épinglée pour sa gestion de la billetterie des JO de Paris 2024",
+     "summary": "La distribution des billets des Jeux olympiques s'est traduite par une \"opacité, source de dérives\", note le rapport.",
+     "published_utc": "2026-12-11T08:28:09+00:00"
+    },
+    {
+     "rank": 17,
+     "title": "A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+     "summary": "Comment vit-on à Kiev, sous les bombes russes ? Les sirènes y retentissent jusqu’à dix fois par jour. À chaque alerte, il faut mettre les enfants à l’abri et trouver les mots pour les rassurer. Les plus jeunes n’ont connu que la guerre. Notre équipe sur place a rencontré ces familles.",
+     "published_utc": "2026-12-10T20:42:11+00:00"
+    },
+    {
+     "rank": 18,
+     "title": "À chaque fois, la demande de remise en liberté de Frédéric Péchier \"génère beaucoup d'angoisse\" chez les parties civiles, déclare leur avocat",
+     "summary": "La troisième demande de remise en liberté de Frédéric Péchier a été rejetée jeudi. Son procès en appel est prévu en septembre 2027.",
+     "published_utc": "2026-12-11T07:35:35+00:00"
+    },
+    {
+     "rank": 19,
+     "title": "A Marseille, le président du Mucem Pierre-Olivier Costa, mis en cause pour des faits de harcèlement moral et sexuel, a été démis de ses fonctions",
+     "summary": "Nommé en 2022, l'ancien directeur de cabinet de Brigitte Macron avait été suspendu cet été, avant de retrouver ses fonctions en novembre.",
+     "published_utc": "2026-12-11T09:30:28+00:00"
+    },
+    {
+     "rank": 20,
+     "title": "Un serpent sort-il vraiment de la bouche de la Vierge Marie dans les nouveaux vitraux de Notre-Dame-de-Paris ?",
+     "summary": "Selon certains usagers des réseaux sociaux, une forme allongée sort de la bouche de la Vierge dans les nouveaux vitraux de la cathédrale Notre-Dame-de-Paris. En réalité, il s'agit d'une image modifiée par intelligence artificielle.",
+     "published_utc": "2026-12-11T07:41:25+00:00"
+    },
+    {
+     "rank": 21,
+     "title": "Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
+     "summary": "Jean-Luc Mélenchon arrive dans la soirée en Martinique, où le chef de l'Etat Emmanuel Macron effectue aussi un déplacement.",
+     "published_utc": "2026-12-11T08:22:57+00:00"
+    },
+    {
+     "rank": 22,
+     "title": "Travailler plus pour... financer les retraites : les 35 heures de nouveau dans le viseur des politiques",
+     "summary": "L'idée vient du député macroniste Pierre Cazeneuve. Il a déposé une proposition de loi en ce sens.",
+     "published_utc": "2026-12-11T07:23:23+00:00"
+    },
+    {
+     "rank": 23,
+     "title": "\"Le meilleur gouvernement possible\" ou un Premier ministre qui a déjà \"trahi ses électeurs\" ? En Israël, pas d'état de grâce pour le nouveau Premier ministre Gadi Eisenkot",
+     "summary": "Avec la mise en place du gouvernement de Gadi Eisenkot, l’ère Benyamin Nétanyahou s’achève, laissant place à une coalition hétéroclite. Dans la rue israélienne, ce basculement suscite un mélange d’enthousiasme, de prudence et de vives critiques.",
+     "published_utc": "2026-12-11T06:05:54+00:00"
+    },
+    {
+     "rank": 24,
+     "title": "Emmanuel Macron reconnaît que les résultats de ses mandats ne sont \"pas à la hauteur\" aux Antilles",
+     "summary": "Le chef de l'Etat entame vendredi une visite de trois jours en Martinique, en Guadeloupe et à Saint-Martin.",
+     "published_utc": "2026-12-11T08:48:28+00:00"
+    },
+    {
+     "rank": 25,
+     "title": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027, mais un coup de pouce sur le logement et les donations",
+     "summary": "L'effort budgétaire prévu pour 2027 va être porté à 58 milliards d'euros, contre 54 milliards initialement prévus.",
+     "published_utc": "2026-12-11T08:30:25+00:00"
+    },
+    {
+     "rank": 26,
+     "title": "Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
+     "summary": "Le groupe de Marine Le Pen a déposé deux amendements au projet de loi de finances pour 2027 pour préserver l'abattement de 10% sur les pensions ou amoindrir les effets du plafonnement souhaité par le gouvernement.",
+     "published_utc": "2026-12-10T16:45:13+00:00"
+    },
+    {
+     "rank": 27,
+     "title": "Budget : \"En tant que candidat à la présidentielle\", Raphaël Glucksmann annonce qu'il n'est pas favorable à la censure du gouvernement",
+     "summary": "Les deux motions de censure, déposées par le PS et La France insoumise, associée aux écologistes et aux communistes, seront discutées vendredi",
+     "published_utc": "2026-12-10T23:56:16+00:00"
+    },
+    {
+     "rank": 28,
+     "title": "\"J'ai envie que ça reste magique malgré la hausse des prix\" : Noël, double charge mentale pour les femmes dans un contexte de pouvoir d'achat restreint",
+     "summary": "Trouver les cadeaux, préparer le repas, organiser les fêtes... Noël représente une vraie charge mentale, qui repose majoritairement sur les femmes. Et qui s'alourdit encore en période d'inflation.",
+     "published_utc": "2026-12-11T07:40:27+00:00"
+    },
+    {
+     "rank": 30,
+     "title": "Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
+     "summary": "Le candidat de droite libérale, qui rivalise désormais avec Jean-Luc Mélenchon dans les sondages en vue de la présidentielle, participait à sa première grande émission de campagne jeudi soir.",
+     "published_utc": "2026-12-11T08:00:47+00:00"
+    },
+    {
+     "rank": 31,
+     "title": "Le Code du travail \"protège surtout le chômage\", estime David Lisnard dans \"L'Heure de vérité\" sur France 2",
+     "summary": "Le candidat de la droite libérale a proposé de réécrire le Code du travail et d'instaurer \"un contrat de travail unique\", issu de la fusion du CDI et du CDD.",
+     "published_utc": "2026-12-10T22:56:07+00:00"
+    }
+   ]
+  },
+  {
+   "source": "Le Monde",
+   "scale_hint": "France",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "EN DIRECT, budget 2027 : à l’Assemblée nationale, la gauche fait le procès du macronisme, durant l’examen des motions de censure sur le budget de la « Sécu »",
+     "summary": "Les deux motions de censure contre le gouvernement Lecornu déposées par la gauche sont examinées à l’Assemblée nationale ce matin. Leur rejet ne fait guère de doute, le Rassemblement national ayant annoncé qu’il ne les voterait pas, après avoir obtenu satisfaction sur l’indexation de l’ensemble des ",
+     "published_utc": "2026-12-11T08:20:56+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Marine Le Pen menacée par le couperet judiciaire avant la présidentielle de 2027",
+     "summary": "La Cour de cassation a annoncé, jeudi 10 décembre, qu’elle examinera les pourvois de la candidate d’extrême droite et de ses coprévenus le 4 mars 2027, sauf si leurs questions prioritaires de constitutionnalité sont transmises au Conseil constitutionnel le 16 décembre.",
+     "published_utc": "2026-12-11T04:15:02+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "La guerre au Soudan, épine dans le pied de Lana Nusseibeh, candidate émiratie à la tête de l’ONU",
+     "summary": "Alors que la diplomate brigue la succession d’Antonio Guterres comme secrétaire générale des Nations unies, l’implication d’Abou Dhabi dans la guerre au Soudan fragilise sa campagne. Accusés d’armer les paramilitaires des Forces de soutien rapide, les Emirats arabes unis sont également mis en cause ",
+     "published_utc": "2026-12-11T09:30:09+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "Pierre-Olivier Costa écarté par l’Elysée de la présidence du MuCEM",
+     "summary": "Par un décret publié vendredi au « Journal officiel », le président de la République a mis fin aux fonctions de celui qui, nommé en 2022 à la tête de l’établissement marseillais, avait été mis à pied en juin après un rapport accablant de l’inspection générale des affaires culturelles recommandant sa",
+     "published_utc": "2026-12-11T06:56:28+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "Le programme « Eco 40-60 » du lave-linge est-il vraiment plus écologique ?",
+     "summary": "Chaque semaine, l’équipe du podcast Chaleur humaine répond à vos questions sur la transition climatique",
+     "published_utc": "2026-12-11T05:15:01+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "Offrir un cadeau à un ado : dix idées pour éviter le flop",
+     "summary": "Vous ne savez plus quoi glisser sous le sapin pour ravir les grands enfants ? Voici un florilège de présents offerts par les lectrices et lecteurs de la newsletter « Darons daronnes », et qui ont fait mouche.",
+     "published_utc": "2026-12-11T05:00:27+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "EN DIRECT, guerre en Ukraine : cinq morts dans des frappes russes sur plusieurs villes ukrainiennes",
+     "summary": "Trois personnes sont mortes à Dnipro et Pavlograd, dans le centre du pays, et deux autres près de Boutcha, non loin de Kiev, selon les autorités locales. L’ambassade américaine à Kiev ferme ses portes au public alors que l’Ukraine anticipe de nouvelles frappes de missiles russes.",
+     "published_utc": "2026-12-11T05:37:14+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "Emmanuel Macron reconnaît que les résultats aux Antilles ne sont « pas à la hauteur », avant un déplacement de trois jours",
+     "summary": "Le chef de l’Etat évoque notamment les crises de l’eau et des sargasses, alors qu’il doit se rendre à la Martinique, à la Guadeloupe et à Saint-Martin pour une tournée de trois jours.",
+     "published_utc": "2026-12-11T07:54:07+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "Stellantis : Antonio Filosa, le patron du constructeur automobile, sous pression",
+     "summary": "L’action du groupe a chuté de 70 % depuis l’arrivée de l’Italo-Brésilien aux manettes en juin 2025. Investisseurs, agence de notation et salariés s’interrogent sur sa stratégie.",
+     "published_utc": "2026-12-11T05:00:12+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "Mort de Ginette Kolinka : Emmanuel Macron va présider une cérémonie d’hommage national la semaine prochaine",
+     "summary": "Ginette Kolinka, née à Paris en 1925 dans une famille juive et déportée en 1944 à l’âge de 19 ans, était devenue une inlassable passeuse de mémoire de l’enfer d’Auschwitz.",
+     "published_utc": "2026-12-11T07:58:03+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "Elections professionnelles dans la police : les syndicats Alliance et Unité au coude-à-coude",
+     "summary": "Les deux organisations sortent vainqueures du scrutin interne dont les résultats ont été annoncés jeudi soir. Unité arrive en tête sur l’ensemble des personnels du ministère de l’intérieur, mais Alliance reste majoritaire chez les gardiens de la paix.",
+     "published_utc": "2026-12-11T04:30:08+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "Scandale des entreprises en difficulté : le non-lieu rendu dans cette affaire d’abus de confiance allégués est annulé et l’enquête relancée",
+     "summary": "Dans un arrêt rendu le 3 décembre, la cour d’appel de Paris estime que le magistrat instructeur chargé du dossier n’avait pas statué sur des soupçons de favoritisme, alors que le ministère public lui avait demandé de se prononcer.",
+     "published_utc": "2026-12-11T07:30:15+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
+     "summary": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation.",
+     "published_utc": "2026-12-11T07:09:47+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "Fin des panneaux directionnels à Paris : « Notre signalétique n’est pas un vestige du passé, elle est un outil robuste, universel et accessible à tous »",
+     "summary": "Après l’annonce de la mairie de la capitale de supprimer la signalisation, à l’heure du GPS, des membres du Collectif Attention, qui lutte contre la surexposition aux écrans, dénoncent une conception de l’espace public qui ignore les conséquences de l’omniprésence du numérique.",
+     "published_utc": "2026-12-11T04:00:07+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "Assurance-vie : l’autorité de marché veut faire le ménage dans les bonus des fonds euros",
+     "summary": "L’Autorité de contrôle prudentiel et de régulation rappelle à l’ordre les compagnies et les conseillers au sujet des bonifications de rendement, alors que le placement préféré des Français bat des records de collecte.",
+     "published_utc": "2026-12-11T05:00:04+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "En Colombie, quatre personnes arrêtées après l’attaque au drone visant le président Abelardo de la Espriella",
+     "summary": "Le chef d’Etat a attribué cette tentative d’attentat, qui s’est déroulée mercredi près de la frontière équatorienne et qui a fait deux morts, à des factions dissidentes de l’ex-guérilla des FARC.",
+     "published_utc": "2026-12-11T03:06:44+00:00"
+    }
+   ]
+  },
+  {
+   "source": "Le Figaro",
+   "scale_hint": "France",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
+     "summary": "Cette semaine, la dirigeante frontiste a dévoilé son programme concernant les banques. Très critique, elle promet de baisser drastiquement les frais pour les épargnants. Toutefois, ces mesures pourraient in fine se retourner contre le client.",
+     "published_utc": "2026-12-11T09:41:19+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Pourvoi de Marine Le Pen envisagé le 4 mars : «Quel que soit le scénario, elle pourra très certainement se présenter», estime Benjamin Morel",
+     "summary": "ENTRETIEN - La Cour de cassation pourrait examiner le recours de la candidate du RN six semaines avant le premier tour, à condition de ne pas transmettre au Conseil constitutionnel les questions de constitutionnalité soulevées par sa défense. Pour le constitutionnaliste, ce calendrier est «plutôt sa",
+     "published_utc": "2026-12-10T21:51:27+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "Procès RN en cassation : l’examen du pourvoi de Marine Le Pen pourrait se tenir le 4 mars 2027",
+     "summary": "En revanche si une QPC est transmise, sur laquelle le Conseil constitutionnel aura trois mois pour trancher, la Cour de cassation devra attendre son retour et l’audience d’examen des pourvois «pourrait être fixée au début du mois de juin 2027», soit après la présidentielle.",
+     "published_utc": "2026-12-10T20:04:52+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "Budget de la Sécu : le gouvernement peut-il vraiment être censuré ? Faites le test",
+     "summary": "SIMULATEUR – Le premier ministre a engagé la responsabilité de son gouvernement sur la première partie du budget de la Sécurité sociale pour 2027. Et affronte ce vendredi deux motions de censure : l’une de LFI et l’autre du PS. Mais quelles alliances pourraient faire tomber le locataire de Matignon ",
+     "published_utc": "2026-12-11T08:23:54+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "Budget : les associations victimes des arbitrages et des restrictions",
+     "summary": "DÉCRYPTAGE - La baisse des aides publiques met à mal l’équilibre déjà fragile des associations qui tentent localement d’aider les plus vulnérables.",
+     "published_utc": "2026-12-11T08:30:00+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "Guillaume Tabard : « Sébastien Lecornu, le joueur d’échecs de Matignon »",
+     "summary": "CONTRE-POINT - L’élu de Vernon ne veut pas se retrouver dans la position de Michel Barnier qui, pour son budget 2025, avait cru obtenir la clémence du RN en échange de quelques concessions.",
+     "published_utc": "2026-12-11T06:57:06+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "Budget : dons familiaux, prêts à taux zéro… Lecornu prend de nouveaux arbitrages pour un «pacte entre générations»",
+     "summary": "INFO LE FIGARO - Avant d’activer une série de 49-3 périlleux qui pourraient causer sa chute à l’Assemblée, le premier ministre abat ses dernières cartes.",
+     "published_utc": "2026-12-11T08:32:53+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "EN DIRECT - Présidentielle 2027 : David Lisnard, «antidote face aux extrêmes» ? Une «phrase de centriste par excellence», fustige Marion Maréchal",
+     "summary": "Dans l’émission L’Heure de vérité sur France 2, David Lisnard a assuré être «le meilleur antidote face aux extrêmes». Une «phrase de centriste par excellence», a fustigé Marion Maréchal qui dénonce le fait que le maire de Cannes pose «un pied d’égalité entre la menace Jean-Luc Mélenchon et le Rassem",
+     "published_utc": "2026-12-11T09:42:02+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "David Lisnard veut s’installer dans la présidentielle en candidat « du réel et du bon sens »",
+     "summary": "DÉCRYPTAGE - Pour son premier grand oral télévisé, sur France 2 ce jeudi soir, le maire de Cannes a fait valoir ses fondamentaux en restant fidèle à sa personnalité.",
+     "published_utc": "2026-12-11T06:47:52+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "Audiences : «L’Heure de vérité» sur France 2 signe un record avec David Lisnard",
+     "summary": "Les audiences du jeudi 10 décembre 2026 pour les programmes diffusés en première partie de soirée.",
+     "published_utc": "2026-12-11T09:27:05+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "L’éditorial du Figaro Magazine : « David Lisnard, le candidat des “Nicolas qui paient” »",
+     "summary": "Les Français qui se tournent vers le président de Nouvelle Énergie révèrent moins la main invisible du marché qu’ils ne rejettent la poigne d’une administration devenue étouffante.",
+     "published_utc": "2026-12-11T06:00:00+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "La percée de David Lisnard va-t-elle réussir à redonner le sourire aux futurs propriétaires immobiliers ?",
+     "summary": "La dynamique du nouveau rival de Marine Le Pen et Jean-Luc Mélenchon dans les sondages, a permis de détendre le taux d’emprunt de la France, scruté de près par les banques pour fixer le taux de crédit",
+     "published_utc": "2026-12-11T05:30:00+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "Avez-vous été convaincu par David Lisnard à «L'heure de vérité» sur France 2 ?",
+     "summary": "",
+     "published_utc": "2026-12-10T22:16:42+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "Les premières images de Peau d’homme, inspiré de la BD d’Hubert et Zanzim, avec Catherine Deneuve et Pomme",
+     "summary": "Le casting prestigieux de la comédie réalisée par Léa Domenach, se dévoile dans une première bande-annonce. Le long-métrage est en compétition au prochain Festival de l’Alpe d’Huez, avant sa sortie en salles le 27 janvier.",
+     "published_utc": "2026-12-11T09:50:49+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "Punch, le macaque à la peluche qui était devenu une star d’internet, est mort",
+     "summary": "Le bébé singe qui avait fait sensation sur internet après avoir «adopté» une peluche, s’est éteint.",
+     "published_utc": "2026-12-11T09:47:26+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "Gadi Eisenkot nouveau premier ministre en Israël : les réactions des dirigeants",
+     "summary": "Les réactions étrangères oscillent entre soutien au nouveau gouvernement, appels à relancer le processus de paix et inquiétudes quant à la stabilité de la région, après plusieurs années de tensions diplomatiques sous Benyamin Netanyahou.",
+     "published_utc": "2026-12-11T09:21:39+00:00"
+    },
+    {
+     "rank": 19,
+     "title": "« La peste et le choléra » : Dujardin, Lhermitte, Perret… Face à un duel Le Pen-Mélenchon, le réflexe anti-RN des artistes vacille",
+     "summary": "ANALYSE - Si le monde de la culture s’est historiquement engagé contre le parti nationaliste, la perspective d’une finale entre sa candidate et le leader Insoumis pousse aujourd’hui certaines vedettes à renvoyer les deux camps dos à dos. Jusqu’à refuser de choisir dans l’isoloir.",
+     "published_utc": "2026-12-11T06:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "source": "Libération",
+   "scale_hint": "France",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "EN DIRECT – Budget 2027 : pour le PS, les macronistes «se sont comportés une fois encore comme s’ils avaient la majorité absolue»",
+     "summary": "Les motions de censure de LFI et du PS sur le projet de budget de la Sécu sont examinées ce vendredi dans la matinée. Puis dans l’après-midi, le Premier ministre devrait de nouveau activer le 49.3 sur le projet de loi de finances de l’Etat.",
+     "published_utc": "2026-12-11T09:38:22+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Marseille : le patron du Mucem Pierre-Olivier Costa démis de ses fonctions par le ministère de la Culture",
+     "summary": "Le président du prestigieux musée marseillais, en poste depuis 2022 après avoir travaillé auprès de Brigitte Macron, était mis en cause depuis le mois de mars 2026 pour des faits de harcèlement moral et sexuel au sein de l’institution.",
+     "published_utc": "2026-12-11T07:15:31+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "Le «bon sens» de David Lisnard : le danger d’un populisme libéral et sécuritaire",
+     "summary": "Après son passage, jeudi soir dans «l’Heure de vérité» sur France 2, le maire de Cannes confirme qu’il veut déborder Marine Le Pen sur sa droite et vendre l’Etat au privé.",
+     "published_utc": "2026-12-11T06:57:19+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "Eisenkot, Trump et les relations entre Israël et les Etats-Unis, un chantier titanesque",
+     "summary": "Investi jeudi 10 décembre, le Premier ministre israélien espère redorer l’image dégradée d’Israël auprès de l’opinion américaine. Il entend surtout avancer main dans la main avec Donald Trump.",
+     "published_utc": "2026-12-11T08:07:33+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "Benyamin Nétanyahou battu en Israël : retour sur un règne à plein régime autoritaire",
+     "summary": "Pendant ses dix-neuf années de pouvoir, l’ex-Premier ministre israélien, qui a laissé sa place à Gadi Eisenkot ce jeudi 10 décembre, a exploité les fractures du pays, adoubé l’extrême droite et érigé la défiance envers les institutions en ressort de mobilisation.",
+     "published_utc": "2026-12-11T05:00:01+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "«Nous sommes passés à ça du crime parfait» : aux assises de la Sarthe, l’erreur presque fatale du médecin qui a signé le certificat de décès de Monique Calippe",
+     "summary": "La cour s’est intéressée ce jeudi 10 décembre aux conditions des morts consécutives des deux octogénaires qu’Alexandre P. et Stéphanie V. sont soupçonnés d’avoir assassinés. L’accusée a avoué pour la première fois des violences physiques sur son beau-père ainsi que la séquestration.",
+     "published_utc": "2026-12-11T07:27:14+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron",
+     "summary": "La présidence de la République a annoncé tôt vendredi 11 décembre la tenue d’une cérémonie, la semaine prochaine, pour commémorer la mémoire de la centenaire, disparue mercredi 9 décembre.",
+     "published_utc": "2026-12-11T07:14:15+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "Tal Bruttmann, historien : «Ginette Kolinka ne cherchait pas à plaire à son auditoire, elle était extrêmement rigoureuse»",
+     "summary": "Le spécialiste de la Shoah et de l’antisémitisme partage ses souvenirs de l’ancienne déportée, titi parisienne qu’il décrit comme une «bonne vivante», morte mercredi 9 décembre à l’âge de 101 ans.",
+     "published_utc": "2026-12-10T17:54:11+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "«On parle de l’avenir de nos enfants, c’est irresponsable» : sur la qualité de l’air, le gouvernement Lecornu fuit ses responsabilités",
+     "summary": "La France a jusqu’au 11 décembre pour transposer dans son droit une directive européenne plus ambitieuse dans la lutte contre les polluants atmosphériques et les particules fines. Au sommet de l’exécutif, personne ne semble pressé de sortir ce texte des méandres législatifs dans lequel il est bloqué",
+     "published_utc": "2026-12-11T04:35:00+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "Désormais, je suis «expagnol», par Paul B. Preciado",
+     "summary": "Après la victoire de la droite et de l’extrême droite en Espagne, le philosophe, chroniqueur à «Libération», ressent ce résultat comme une onde de choc qui lui traverse le corps. La perte d’un sentiment d’appartenance.",
+     "published_utc": "2026-12-11T05:00:01+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "Wild Classical Music Ensemble & Fournèz, Björk, Justice… Qu’est-ce qu’on écoute cette semaine ?",
+     "summary": "Pop, rock, musiques électroniques… Chaque semaine, «Libé» vous aide à vous y retrouver dans l’actu des sorties.",
+     "published_utc": "2026-12-11T05:00:01+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "Chez Les Ecologistes, sidération devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
+     "summary": "Les révélations de «Mediapart» mercredi 9 décembre instillent le doute chez certains responsables des verts alors que leurs militants sont appelés à voter jusqu’à dimanche pour valider un «accord de coalition» avec les insoumis en 2027.",
+     "published_utc": "2026-12-10T18:12:07+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "Au côté des victimes de Gilles Delignac, condamné pour viols : «On imagine un monstre mais il ne m’a pas fait peur»",
+     "summary": "Alors que l’ancien professeur de l’établissement privé catholique Saint-Genès, à Bordeaux, a été condamné ce jeudi 10 décembre, Luz et ses parents reviennent sur ces deux semaines de procès.",
+     "published_utc": "2026-12-10T19:31:08+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "Boomers contre Gen Z : à chacun d’affronter ses propres aveuglements",
+     "summary": "Au lieu de s’épuiser en reproches envers ses aînés ou la jeunesse, tout le monde devrait ausculter ses propres contradictions pour mieux aider la gauche à se réconcilier et affronter l’extrême droite.",
+     "published_utc": "2026-12-10T18:59:28+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "«C’est quand même un gros beauf» : au RN, malgré le mépris, l’inquiétude Lisnard",
+     "summary": "Les troupes de Marine Le Pen attaquent le candidat Nouvelle Energie à la présidentielle, qui pourrait compromettre leur face-à-face rêvé contre Jean-Luc Mélenchon et met en lumière une campagne jugée atone.",
+     "published_utc": "2026-12-11T09:12:40+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "Victoire de l’extrême droite en Saxe-Anhalt : invoquer la démocratie pour mieux la détruire",
+     "summary": "L’élection d’Ulrich Siegmund, le candidat de l’AfD, à la tête du Land, montre comment un parti extrémiste ébranle la démocratie allemande par le truchement de ses propres institutions, en exploitant ses ressources et ses fragilités, analyse l’historienne Hélène Miard-Delacroix.",
+     "published_utc": "2026-12-11T05:00:01+00:00"
+    },
+    {
+     "rank": 17,
+     "title": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
+     "summary": "Alors que la motion déposée par les élus roses est soumise au vote vendredi 11 décembre, le candidat à la présidentielle entend ménager les deux camps au sein du PS, entre partisans de la chute du gouvernement et tenants de la stabilité.",
+     "published_utc": "2026-12-10T17:56:18+00:00"
+    },
+    {
+     "rank": 18,
+     "title": "Trafic d’œuvres d’art : l’IA, un détective prisé",
+     "summary": "Grâce à d’immenses bases de données de biens volés, l’intelligence artificielle a bouleversé le travail des policiers traquant les œuvres spoliées et des musées cherchant à retracer la provenance de leurs collections. Des outils sont même accessibles à tous, de quoi nous transformer en enquêteurs am",
+     "published_utc": "2026-12-10T14:47:01+00:00"
+    },
+    {
+     "rank": 19,
+     "title": "A son procès pour corruption au Togo, Vincent Bolloré nie l’ensemble des faits : «Je n’aurais jamais pensé en arriver là»",
+     "summary": "Devant le tribunal correctionnel de Paris, l’homme d’affaires d’extrême droite a fermement réfuté les accusations à son encontre, ce jeudi. Pour lui, obtenir la concession du port de Lomé était tellement évident qu’elle serait sans lien avec le financement de la campagne présidentielle de Faure Gnas",
+     "published_utc": "2026-12-10T18:46:50+00:00"
+    },
+    {
+     "rank": 20,
+     "title": "Présidentielle : Teddy Riner refait surface sur les réseaux sociaux",
+     "summary": "Absent des terrains de campagne depuis le 20 heures de France 2 il y a près de deux semaines, le judoka est ressorti ce jeudi 10 décembre pour reparler de Russie et d’Ukraine et tenter de faire taire la petite musique d’un abandon.",
+     "published_utc": "2026-12-10T18:54:32+00:00"
+    }
+   ]
+  },
+  {
+   "source": "Le Parisien",
+   "scale_hint": "France",
+   "status": "erreur: HTTPError: HTTP Error 403: Forbidden",
+   "items": []
+  },
+  {
+   "source": "Euronews",
+   "scale_hint": "Europe",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "Budget de la Sécurité sociale : Sébastien Lecornu face à deux motions de censure",
+     "summary": "Sébastien Lecornu vise 58 milliards d’euros d'économies pour laisser à son successeur des \"marges de manœuvre pour gouverner\". Mais le Premier ministre doit d'abord échapper à deux motions de censure, tandis que le RN maintient la pression sur la question de l'avantage fiscal accordé aux retraités.",
+     "published_utc": "2026-12-11T09:43:18+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Stellantis garde son usine de Brampton grâce à un accord d'aide financière des gouvernements",
+     "summary": "Ce revirement met fin à une dispute qui durait depuis plusieurs semaines, au cours de laquelle le Premier ministre Mark Carney a accusé le constructeur automobile de trahir ses employés.",
+     "published_utc": "2026-12-11T09:10:25+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "NAZA : documentaire primé sur Gaza dans le viseur du gouvernement israélien",
+     "summary": "Le documentaire largement salué est désormais disponible — NAZA est l'un des films les plus essentiels et urgents de 2026.",
+     "published_utc": "2026-12-11T09:08:15+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "Anthropic alerte : l'IA pourrait dépasser largement l'humain d'ici 2028",
+     "summary": "Une étude publiée jeudi par cinq économistes d'Anthropic et un chercheur de l'université Stanford indique que les progrès de l'IA pourraient s'accélérer de manière spectaculaire au cours des deux prochaines années.",
+     "published_utc": "2026-12-11T09:02:34+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "France et Chine partagent l’objectif de garder l’IA sous contrôle humain",
+     "summary": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, a déclaré que les deux pays veulent que l'intelligence artificielle reste sous le contrôle de l'humanité, alors qu'il rencontrait de hauts responsables chinois à Pékin.",
+     "published_utc": "2026-12-11T08:35:43+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "Don McLean, chanteur de « American Pie », est mort à 81 ans en Californie",
+     "summary": "Le célèbre auteur-compositeur-interprète américain, connu comme *\"le troubadour américain\"*, est mort d'un arrêt cardiaque.",
+     "published_utc": "2026-12-11T08:34:39+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "Frappes russes en Ukraine: au moins quatre morts et plusieurs blessés",
+     "summary": "Les forces russes ont tiré \"seize missiles balistiques en moins d'une heure\" sur Kyiv et Dnipro jeudi soir, selon le président ukrainien Volodymyr Zelensky.",
+     "published_utc": "2026-12-11T08:24:06+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "Nvidia : Jensen Huang promet de nouveaux garde-fous contre l’exportation de puces IA vers la Chine",
+     "summary": "Jensen Huang a durci l'accès aux systèmes d'IA avancés de Nvidia, tandis que des élus américains l'interrogeaient sur une liaison avec une femme soupçonnée de liens avec les services secrets chinois.",
+     "published_utc": "2026-12-11T08:15:38+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "Oslo : une marche aux flambeaux pour célébrer la Nobel Navi Pillay",
+     "summary": "Des centaines de personnes ont défilé dans les rues d'Oslo jeudi 10 décembre 2026 pour un cortège aux flambeaux en l'honneur de la juriste sud-africaine Navi Pillay, lauréate du prix Nobel de la paix 2026, peu après qu'elle a appelé à défendre la justice internationale et les droits humains.",
+     "published_utc": "2026-12-11T08:01:15+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "Alentejo : trois villages portugais parmi les cinq localités les plus sous-estimées d’Europe",
+     "summary": "Mértola, Marvão et Castelo de Vide figurent parmi cinq villages européens, à la fois pittoresques, perchés sur des collines près d'aéroports, mais sous-valorisés et peu présents sur les réseaux sociaux.",
+     "published_utc": "2026-12-11T07:56:08+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "Thomas Markle plaide non coupable de deux chefs de pédopornographie en Californie",
+     "summary": "Meghan Markle a déclaré avoir coupé tout contact entre son père, avec qui elle est brouillée, et ses enfants après de précédentes accusations \"troublantes et perturbantes\".",
+     "published_utc": "2026-12-11T07:52:12+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "Venezuela : un séisme de magnitude 4,6 secoue Caracas, aucune victime signalée",
+     "summary": "Un séisme modéré a secoué Caracas et l'État côtier voisin de La Guaira jeudi 10 décembre 2026, poussant des habitants effrayés dans les rues. La secousse a ravivé le souvenir des séismes dévastateurs de juin.",
+     "published_utc": "2026-12-11T07:30:28+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "Rentrée d’un étage de fusée chinoise CZ-2F illumine le ciel du nord du Portugal et de Galice",
+     "summary": "Après plusieurs signalements d'observation d'objets étranges dans le ciel, l'armée de l'air a indiqué que le phénomène est lié à la rentrée atmosphérique d'un objet spatial au stade de fusée.",
+     "published_utc": "2026-12-11T07:23:26+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "Bourses mondiales en chute: Europe et valeurs IA reculent, Brent perd 5 %",
+     "summary": "Les actions européennes ont nettement reculé vendredi à l'ouverture. L'inflation américaine renforce les attentes de nouvelles hausses de taux de la Réserve fédérale, pesant sur la tech mondiale. Les prix du pétrole chutent sur l'espoir d'une fin de la guerre avec l'Iran.",
+     "published_utc": "2026-12-11T07:20:05+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "La \"politique toxique\" espagnole fait dérailler les négociations budgétaires de l’UE, stupéfaction à Bruxelles",
+     "summary": "À Bruxelles, les diplomates ont du mal à digérer l'annulation brutale du sommet de décembre, censé conclure les négociations sur le budget de l'UE.",
+     "published_utc": "2026-12-11T07:18:48+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "Scènes de liesse et champagne à Tel-Aviv pour célébrer le départ de Netanyahou",
+     "summary": "Scènes de liesse, champagne et danses dans les rues de Tel-Aviv : des centaines d'Israéliens ont célébré l'investiture de Gadi Eisenkot, qui met fin à quatre années de pouvoir de Benjamin Netanyahou.",
+     "published_utc": "2026-12-11T07:05:45+00:00"
+    },
+    {
+     "rank": 17,
+     "title": "L'UE reporte les négociations budgétaires, l'Espagne refuse de sceller un accord",
+     "summary": "L'Union européenne a repoussé les discussions clés sur le budget à la mi-janvier, après que le Premier ministre espagnol par intérim Pedro Sánchez a déclaré qu'il ne peut pas légalement approuver un accord.",
+     "published_utc": "2026-12-11T07:04:42+00:00"
+    },
+    {
+     "rank": 18,
+     "title": "Boire de la bière vous rendrait plus attirant pour les moustiques, suggère une étude",
+     "summary": "Une nouvelle étude suggère que la bière, la crème solaire et même la personne avec qui vous partagez votre lit peuvent influencer l'attrait que vous exercez sur les moustiques.",
+     "published_utc": "2026-12-11T06:22:04+00:00"
+    },
+    {
+     "rank": 19,
+     "title": "Ursula von der Leyen ne briguera pas un troisième mandat à la tête de la Commission européenne",
+     "summary": "Élue une première fois en 2019, puis reconduite en juillet 2024 pour un second mandat de cinq ans, Ursula von der Leyen quittera la présidence de la Commission européenne en novembre 2029.",
+     "published_utc": "2026-12-11T06:20:01+00:00"
+    },
+    {
+     "rank": 20,
+     "title": "En Allemagne, l’essor des pompes à chaleur pourrait réduire fortement les factures d’énergie",
+     "summary": "\"*En seulement un an, nous pouvons donner à des millions d'Européens un meilleur contrôle sur leurs factures d'énergie et une protection durable contre les chocs des prix de l'énergie.*\"",
+     "published_utc": "2026-12-11T06:02:39+00:00"
+    },
+    {
+     "rank": 21,
+     "title": "Tendances des voyages d'aventure en 2027 : océans, biodiversité et Europe méconnue",
+     "summary": "De l'engagement en faveur de la protection de la faune locale aux voyages vers des destinations méconnues d'Europe, voici ce qui pourrait définir les vacances d'aventure en 2027.",
+     "published_utc": "2026-12-11T06:00:55+00:00"
+    },
+    {
+     "rank": 22,
+     "title": "L’info du jour | 11 décembre 2026 - Matin",
+     "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 11 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement.",
+     "published_utc": "2026-12-11T06:00:16+00:00"
+    },
+    {
+     "rank": 23,
+     "title": "Dépenses imprévues : 29 % des Européens ne peuvent les payer, la Grèce en tête",
+     "summary": "Une machine à laver en panne ou une facture dentaire peuvent vite devenir une crise pour de nombreux foyers. Près de trois personnes sur 10 dans l'UE ne peuvent pas couvrir une dépense imprévue. Des experts expliquent pourquoi cela varie autant en Europe.",
+     "published_utc": "2026-12-11T05:07:12+00:00"
+    },
+    {
+     "rank": 24,
+     "title": "Le Britannique Simeon Barclay remporte le Turner Prize 2026 pour « The Ruin »",
+     "summary": "La chanteuse de Skunk Anansie, Skin, a dévoilé Simeon Barclay comme lauréat du prix Turner de cette année lors d'une cérémonie au MIMA. Barclay reçoit 25 000 £ (30 000 €), tandis que chacun des trois autres artistes présélectionnés reçoit 10 000 £ (12 000 €).",
+     "published_utc": "2026-12-10T21:37:07+00:00"
+    },
+    {
+     "rank": 25,
+     "title": "Le pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
+     "summary": "Marine Le Pen s'est pourvue en cassation dans l'affaire des assistants parlementaires du Front national. Ce jeudi 10 décembre, la cour de cassation a indiqué que l'examen de ce pourvoi \"devrait se tenir\" le 4 mars 2027.",
+     "published_utc": "2026-12-10T20:15:43+00:00"
+    },
+    {
+     "rank": 26,
+     "title": "Pourquoi le chef de l’Otan s’est-il rendu sur la base des sous-marins nucléaire française de l’Île-Longue ?",
+     "summary": "Le secrétaire général de l’Otan, Mark Rutte, a visité la base de sous-marins de l’Île-Longue, en Bretagne. Cette première met en lumière la dissuasion nucléaire française et la coopération européenne proposée par Emmanuel Macron.",
+     "published_utc": "2026-12-10T19:33:04+00:00"
+    },
+    {
+     "rank": 27,
+     "title": "Israël : Gadi Eisenkot devient Premier ministre après avoir été investi par la Knesset",
+     "summary": "Le Parlement israélien a finalement voté en faveur d'un gouvernement dirigé par Gadi Eisenkot, mettant ainsi fin au mandat de Benjamin Netanyahou. Cette décision intervient après plusieurs semaines de négociations entre les différentes formations politiques.",
+     "published_utc": "2026-12-10T19:21:54+00:00"
+    },
+    {
+     "rank": 28,
+     "title": "La RAE élit Inés Fernández-Ordóñez, première directrice depuis 1713",
+     "summary": "Née à Madrid en 1961, la nouvelle directrice est docteure en philologie hispanique et professeure de langue espagnole à l'université autonome de Madrid. Elle occupe le siège 'P' de la Real Academia Española (RAE) depuis 2011 et a fait partie de son conseil de direction.",
+     "published_utc": "2026-12-10T18:32:35+00:00"
+    },
+    {
+     "rank": 29,
+     "title": "Kosovo : la vice-Première ministre plaide pour l’UE et la reconnaissance mutuelle avec la Serbie",
+     "summary": "Donika Gërvalla-Schwarz, vice-Première ministre du Kosovo, explique à Euronews les ambitions du pays de devenir État membre de l'Union européenne.",
+     "published_utc": "2026-12-10T18:24:10+00:00"
+    },
+    {
+     "rank": 30,
+     "title": "Le ministre estonien: guerres russe et iranienne liées, 2027 pourrait être plus dangereux",
+     "summary": "Le ministre estonien des Affaires étrangères a rejoint des dirigeants européens au Doha Forum pour renforcer le partenariat avec le Golfe, alors qu'en l'absence de fin aux guerres iranienne et russe, 2027 pourrait être une année encore \"plus dangereuse\" pour le monde.",
+     "published_utc": "2026-12-10T18:15:35+00:00"
+    },
+    {
+     "rank": 31,
+     "title": "À Bali, Prabowo présente son Indonésie réformée aux investisseurs mondiaux",
+     "summary": "Lors d'un forum à Bali, le président indonésien a promis de réduire le secteur public, de vendre des hôtels et d'ouvrir les infrastructures aux investisseurs privés. Derrière se trouve Danantara, le fonds au cœur de la plus vaste refonte de l'économie indonésienne depuis des décennies.",
+     "published_utc": "2026-12-10T18:07:32+00:00"
+    },
+    {
+     "rank": 32,
+     "title": "Colombie : après l'attaque au drone contre le président, les autorités accusent la guérilla des FARC",
+     "summary": "L'attentat contre le président colombien à Pasto a déjà fait deux morts. Les autorités enquêtent sur l'implication possible des FARC, tandis que les États-Unis offrent leur aide pour retrouver les responsables.",
+     "published_utc": "2026-12-10T17:53:20+00:00"
+    },
+    {
+     "rank": 33,
+     "title": "Biélorussie : moins de prisonniers politiques, mais les droits humains ne s'améliorent pas",
+     "summary": "Souvent qualifié de \" *dernière dictature d'Europe* \", le Bélarus semble libérer davantage et détenir moins de prisonniers politiques. Mais alors que la Commission européenne marque la journée des droits humains et sa journée du Bélarus, cela signifie-t-il que le pays progresse en matière de droits ",
+     "published_utc": "2026-12-10T17:40:07+00:00"
+    },
+    {
+     "rank": 34,
+     "title": "La Sud-Africaine Navi Pillay reçoit le prix Nobel de la paix 2026 à Oslo",
+     "summary": "La juriste sud-africaine Navi Pillay a reçu le prix Nobel de la paix 2026 à l'hôtel de ville d'Oslo. L'ancienne cheffe des droits humains de l'ONU a été honorée pour ses efforts pour promouvoir la paix et le droit international.",
+     "published_utc": "2026-12-10T17:37:43+00:00"
+    },
+    {
+     "rank": 35,
+     "title": "Usage militaire de l'IA : Emmanuel Macron appelle l'Europe à s'unir, tout en exigeant des garde-fous éthiques",
+     "summary": "Le président français, qui s'exprimait à l'École de guerre, a déclaré que la course mondiale à l'IA menée par les États-Unis et la Chine laissait \"peu de place pour les retardataires\".",
+     "published_utc": "2026-12-10T17:28:42+00:00"
+    },
+    {
+     "rank": 36,
+     "title": "L’info du jour | 10 décembre 2026 - Soir",
+     "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 10 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement.",
+     "published_utc": "2026-12-10T17:00:34+00:00"
+    },
+    {
+     "rank": 37,
+     "title": "Coalition menée par l’Arabie saoudite lance des frappes massives au Yémen",
+     "summary": "Le Yémen aurait été frappé jeudi par plusieurs frappes aériennes saoudiennes, notamment dans la capitale du pays, Sanaa.",
+     "published_utc": "2026-12-10T16:26:45+00:00"
+    },
+    {
+     "rank": 38,
+     "title": "Poutine refuse d'évoquer la fin de la guerre et assure que l'économie russe est stable",
+     "summary": "Vladimir Poutine, 74 ans, qui dirige la Russie depuis plus d'un quart de siècle, utilise des conférences de presse soigneusement scénarisées pour affermir son pouvoir et exposer ses vues, mêlant critiques de l'Occident et promesses sociales.",
+     "published_utc": "2026-12-10T16:08:27+00:00"
+    },
+    {
+     "rank": 39,
+     "title": "Zlata Ognevich, une semaine de vie et de musique à Kyiv sous les frappes russes",
+     "summary": "La chanteuse ukrainienne Zlata Ognevich, star de l'Eurovision 2013, raconte une semaine à Kyiv, entre musique, concerts pour les soldats et projets internationaux, malgré les attaques russes incessantes.",
+     "published_utc": "2026-12-10T16:05:02+00:00"
+    },
+    {
+     "rank": 40,
+     "title": "Russie : le journaliste d'investigation Oleg Roldugin condamné à près de six ans de colonie pénitentiaire",
+     "summary": "Oleg Roldugin est connu pour ses enquêtes et a publié, cette année, plusieurs articles cette année sur la richesse de hauts responsables russes.",
+     "published_utc": "2026-12-10T15:40:18+00:00"
+    }
+   ]
+  },
+  {
+   "source": "Politico Europe",
+   "scale_hint": "Europe",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "2027 : ce que le recours aux médias traditionnels dit des candidats",
+     "summary": "POLITICO a compté les apparitions médiatiques de Jean-Luc Mélenchon, Marine Le Pen et Edouard Philippe de fin août à fin novembre et fait appel à deux experts pour analyser leurs stratégies respectives.",
+     "published_utc": "2026-12-11T05:00:00+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Wie gefährlich wird Schwesig für Merz?",
+     "summary": "Manuela Schwesig greift nach dem SPD-Vorsitz und bringt eine mögliche Regierungskoalition schon jetzt unter Hochspannung. Die Ministerpräsidentin von Mecklenburg-Vorpommern gilt als Kritikerin von Friedrich Merz. Ob sie auf Konfrontationskurs bleibt oder sich dem Koalitionsfrieden beugt, entscheidet",
+     "published_utc": "2026-12-11T04:50:49+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "Europe can put time on the patient’s side",
+     "summary": "The clock is ticking faster. Decisions made by Member States today will shape how quickly innovation reaches patients for years to come.",
+     "published_utc": "2026-12-11T04:00:00+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "What’s the point of a 10-year plan?",
+     "summary": "Next week, Andy Burnham will deliver his version of a Christmas gift: a 10-year plan for the U.K. The Plan for Britain, as it is officially called, is pitched as the prime minister’s blueprint to end “40 years of neoliberalism” and set the country on a different course for the next decade. But this ",
+     "published_utc": "2026-12-11T03:01:00+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "Andy Burnham wrestles with his 10-year manifesto",
+     "summary": "The U.K. prime minister's 10-year plan for Britain next week will either be a high-level vision, a spending pitch and a manifesto for an election — or a mix of all three.",
+     "published_utc": "2026-12-11T03:00:00+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "The horror! The horror! When scary movies meet politics",
+     "summary": "Welcome to Declassified, a weekly humor column. What is the scariest movie ever made? Is it the one where a central character’s head spins around and she projectile vomits green liquid (which happened in both “The Exorcist” and the 2026 State of the European Union speech)? Perhaps it is the film in ",
+     "published_utc": "2026-12-11T03:00:00+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "Exclusive: Von der Leyen, Metsola and Zelenskyy at the POLITICO 28 gala",
+     "summary": "Presented by Naturgy.",
+     "published_utc": "2026-12-11T03:00:00+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "Meloni’s rise as global right-wing power broker comes at a price",
+     "summary": "From Marine Le Pen’s visit to CPAC’s planned gathering in Rome, the Italian leader faces an increasingly delicate balancing act.",
+     "published_utc": "2026-12-11T03:00:00+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "Two more major EU cash scandals rock Greek politics",
+     "summary": "The European Public Prosecutor's Office is investigating potential fraud in two multi-million euro projects involving recycling kiosks and water meters.",
+     "published_utc": "2026-12-11T03:00:00+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "The EU’s year of chaos arrives a month early",
+     "summary": "Everyone knew 2027 would be turbulent. They didn't expect the fireworks to start so soon.",
+     "published_utc": "2026-12-11T02:37:12+00:00"
+    }
+   ]
+  },
+  {
+   "source": "France 24",
+   "scale_hint": "Monde",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "Combats en Somalie, députés sénégalais exclus, procès de Kamel Daoud : l'hebdo Afrique",
+     "summary": "",
+     "published_utc": "2026-12-11T09:46:38+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Un jeudi sans défaite qui profite à l’indice UEFA français",
+     "summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb",
+     "published_utc": "2026-12-11T09:19:31+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
+     "summary": "Emmanuel Macron présidera la semaine prochaine une cérémonie d'hommage national à Ginette Kolinka, l'une des dernières rescapées du camp d'extermination d'Auschwitz-Birkenau, morte mercredi à l'âge de 101 ans.",
+     "published_utc": "2026-12-11T09:12:34+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "Israël : Gadi Eisenkot un Premier ministre \"normal\"?",
+     "summary": "À la une de la presse ce vendredi : une nouvelle ère, un bilan inquiétant et un détective numérique.",
+     "published_utc": "2026-12-11T09:08:26+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "Mis en cause pour harcèlement, le président du Mucem démis de ses fonctions",
+     "summary": "Mis en cause pour des faits de harcèlement moral et sexuel qu'il conteste, Pierre-Olivier Costa, président du Mucem à Marseille, a été démis de ses fonctions vendredi. Les équipes du musée s'étaient mobilisées contre son retour après une suspension de quatre mois.",
+     "published_utc": "2026-12-11T07:05:38+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "Macron attendu aux Antilles pour une tournée-bilan, sur fond de crises non réglées",
+     "summary": "Quelques heures avant son arrivée en Martinique, Emmanuel Macron a reconnu que son bilan aux Antilles n'était \"pas à la hauteur\" des enjeux. Attendu dans plusieurs collectivités ultramarines pour une tournée-bilan, le président français admet que \"beaucoup reste à faire\", notamment face à la vie chè",
+     "published_utc": "2026-12-11T06:47:40+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "En Inde, un tigre évadé d'un zoo traqué par des éléphants et des drones",
+     "summary": "Un tigre réputé dangereux échappe toujours aux centaines de personnes mobilisées pour le retrouver dans le sud de l'Inde, près d'une semaine après son évasion d'un zoo. Drones, chiens renifleurs, caméras thermiques et même deux éléphants ont été déployés pour tenter de le capturer.",
+     "published_utc": "2026-12-11T06:41:40+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "\"GTA VI\" sacré jeu de l'année aux Game Awards",
+     "summary": "\"Grand Theft Auto VI\" a été sacré jeu de l'année dans la nuit de jeudi à vendredi aux Game Awards, l'équivalent des Oscars du jeu vidéo.",
+     "published_utc": "2026-12-11T06:31:40+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netanyahu",
+     "summary": "Le Parlement israélien a accordé, jeudi, sa confiance à Gadi Eisenkot. Le nouveau Premier ministre rassemble des partis allant de la gauche à la droite nationaliste, en passant par des ultraorthodoxes. Il déloge Benjamin Netanyahu, 77 ans, qui reste député et est désormais chef de l'opposition à la ",
+     "published_utc": "2026-12-11T03:39:53+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "Ukraine en direct : le chef de la diplomatie française appelle Pékin à aider à éviter une \"escalade\"",
+     "summary": "En visite à Pékin, le ministre français des Affaires étrangères Jean-Noël Barrot a appelé, vendredi, la Chine à aider à éviter une \"escalade\" dans la guerre en Ukraine. Le président ukrainien Volodymyr Zelensky a indiqué jeudi soir que la Russie avait frappé Kiev et Dnipro avec 16 missiles balistiqu",
+     "published_utc": "2026-12-11T03:23:48+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "Budget : Lecornu devrait échapper aux premières motions de censure mais reste sous pression",
+     "summary": "Sébastien Lecornu devrait survivre vendredi à deux motions de censure, le Rassemblement national ayant annoncé qu'il ne les voterait pas. Mais ce répit sera de courte durée pour le Premier ministre, qui devrait de nouveau engager la responsabilité de son gouvernement sur la partie recettes du budget",
+     "published_utc": "2026-12-11T00:05:38+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "Israël : la fin de l'ère Netanyahu ?",
+     "summary": "Pressenti pour accéder au poste de Premier ministre israélien, l’ancien général Gadi Eisenkot a affiché, jeudi devant le Parlement, sa fermeté à l’égard de l’Iran et du Hamas. Il a également promis d’œuvrer à \"guérir\" une société profondément fracturée. Son intervention a été marquée par de vives in",
+     "published_utc": "2026-12-10T23:53:34+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "Mondial féminin : 61 ans de retard sur les hommes",
+     "summary": "Demain, à 17 h 30, heure de Paris, les Françaises vont découvrir leurs adversaires pour la Coupe du monde 2027. Le tournoi aura lieu l’été prochain au Brésil, le tirage se fait d’ailleurs à Rio. Depuis la création de ce sport au milieu du XIXe siècle, les femmes ont toujours joué au football, mais i",
+     "published_utc": "2026-12-10T23:21:52+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu quitte le pouvoir",
+     "summary": "À 77 ans, Benjamin Netanyahu quitte le poste de Premier ministre d'Israël après 19 ans cumulés au pouvoir et cède la place à Gadi Eisenkot. Son règne restera marqué par l'attaque du 7-Octobre et la guerre à Gaza, tandis qu'il reste visé par des poursuites pour corruption et un mandat d'arrêt de la C",
+     "published_utc": "2026-12-10T22:30:03+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "Offensive antigangs en Haïti : à Carrefour, des centaines d'habitants fuient les combats",
+     "summary": "La commune de Carrefour, près de Port-au-Prince, est le théâtre depuis le début du mois de décembre de violents affrontements entre gangs et forces de sécurité. Les habitants, pris en étau, tentent de s'enfermer chez eux ou de s'enfuir.",
+     "published_utc": "2026-12-10T22:22:09+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
+     "summary": "Au coude-à-coude avec Jean-Luc Mélenchon derrière Marine Le Pen dans les sondages pour la présidentielle française, le maire de Cannes David Lisnard a défendu jeudi sur France 2 un programme très libéral, avec 200 milliards d'euros de dépenses publiques en moins sur le quinquennat et une désindexati",
+     "published_utc": "2026-12-10T21:56:10+00:00"
+    },
+    {
+     "rank": 17,
+     "title": "Israël : les nerfs d'acier de Gadi Eisenkot pour détrôner Benjamin Netanyahu",
+     "summary": "L'ancien général Gadi Eisenkot a été désigné, jeudi, Premier ministre d'Israël avec la promesse de tourner la page du long règne de Benjamin Netanyahu, qui a profondément divisé le pays et terni son image à l'international. Au cours de la campagne électorale et de la difficile formation du gouvernem",
+     "published_utc": "2026-12-10T21:28:16+00:00"
+    },
+    {
+     "rank": 18,
+     "title": "Au Sénégal, deux députés du Pastef ont été exclus de l'Assemblée nationale",
+     "summary": "Au Sénégal le Pastef d'Ousmane Sonko a mis ses menaces à exécution. Deux députés du parti qui s'étaient rapprochés ouvertement du président Bassirou Diomaye Faye ont été exclus de l'Assemblée nationale après avoir été éjectés du Pastef. Le parti du président de l'Assemblée nationale invoque le règle",
+     "published_utc": "2026-12-10T21:21:52+00:00"
+    },
+    {
+     "rank": 19,
+     "title": "Israël : les intox de Netanyahu pour saboter l'alliance entre Eisenkot et les partis arabes",
+     "summary": "Gadi Eisenkot devient le nouveau Premier ministre d'Israël après avoir obtenu la confiance de la Knesset, plus d'un mois après les élections. Dans cet intervalle, son prédécesseur Benjamin Netanyahu a tenté de saboter l'alliance politique avec les partis arabes. Pour cela, le leader du Likoud a mult",
+     "published_utc": "2026-12-10T20:51:42+00:00"
+    },
+    {
+     "rank": 20,
+     "title": "En direct : Gadi Eisenkot nouveau Premier ministre d'Israël avec 58 voix sur 120, Netanyahu évincé du pouvoir",
+     "summary": "",
+     "published_utc": "2026-12-10T20:16:09+00:00"
+    },
+    {
+     "rank": 21,
+     "title": "Ginette Kolinka, survivante d'Auschwitz, témoigne",
+     "summary": "À l’occasion de la disparition de Ginette Kolinka, rescapée de la Shoah, à l’âge de 101 ans, France 24 rediffuse cette vidéo réalisée en janvier 2025 par nos journalistes Stéphanie Trouillard et Claire Paccalin, qui avaient pu la rencontrer et recueillir son témoignage.",
+     "published_utc": "2026-12-10T19:47:18+00:00"
+    },
+    {
+     "rank": 22,
+     "title": "Cinq ans de guerre en Ukraine : quel cap pour Poutine ?",
+     "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement militaire à Kaliningrad. Quelle stratégie le Kremlin cherch",
+     "published_utc": "2026-12-10T18:55:38+00:00"
+    },
+    {
+     "rank": 23,
+     "title": "Cinq ans de guerre en Ukraine : quel cap pour Poutine ?",
+     "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement militaire à Kaliningrad. Quelle stratégie le Kremlin cherch",
+     "published_utc": "2026-12-10T18:54:40+00:00"
+    },
+    {
+     "rank": 24,
+     "title": "Dangote annonce 68 milliards de dollars d'investissement en Afrique d'ici 2030",
+     "summary": "🇳🇬 Dangote Industries prévoit près de 68 milliards de dollars d’investissements en Afrique d’ici 2030. Jamais un tel investissement n'avait été annoncé pour le continent. Le groupe du milliardaire Aliko Dangote prépare un vaste plan d’expansion industrielle.",
+     "published_utc": "2026-12-10T18:44:56+00:00"
+    }
+   ]
+  },
+  {
+   "source": "BBC World",
+   "scale_hint": "Monde",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+     "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+     "published_utc": "2026-12-11T04:22:31+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+     "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+     "published_utc": "2026-12-11T00:12:22+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+     "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+     "published_utc": "2026-12-11T00:42:04+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+     "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+     "published_utc": "2026-12-10T23:43:05+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+     "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+     "published_utc": "2026-12-11T04:17:38+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+     "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+     "published_utc": "2026-12-11T02:42:20+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+     "published_utc": "2026-12-10T18:01:01+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+     "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+     "published_utc": "2026-12-10T21:05:53+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+     "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+     "published_utc": "2026-12-10T15:21:37+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+     "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+     "published_utc": "2026-12-11T03:11:04+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+     "published_utc": "2026-12-10T19:28:58+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+     "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+     "published_utc": "2026-12-10T19:23:11+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+     "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+     "published_utc": "2026-12-10T17:31:39+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+     "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+     "published_utc": "2026-12-10T11:20:41+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+     "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+     "published_utc": "2026-12-10T13:44:50+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+     "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+     "published_utc": "2026-12-10T11:25:53+00:00"
+    },
+    {
+     "rank": 17,
+     "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+     "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+     "published_utc": "2026-12-10T11:18:16+00:00"
+    },
+    {
+     "rank": 18,
+     "title": "ChatGPT spots man is having stroke in chat about tech support",
+     "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+     "published_utc": "2026-12-10T16:09:02+00:00"
+    },
+    {
+     "rank": 19,
+     "title": "Impact 'very real', says security analyst who says he exploited flaws",
+     "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+     "published_utc": "2026-12-11T09:45:23+00:00"
+    },
+    {
+     "rank": 20,
+     "title": "Watch: The woman erasing tattoos of her ex's name from her body",
+     "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+     "published_utc": "2026-12-11T08:58:59+00:00"
+    },
+    {
+     "rank": 21,
+     "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+     "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+     "published_utc": "2026-12-10T22:12:55+00:00"
+    },
+    {
+     "rank": 22,
+     "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+     "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+     "published_utc": "2026-12-11T00:57:03+00:00"
+    },
+    {
+     "rank": 23,
+     "title": "President Trump is now an FBI Special Agent. What does that mean?",
+     "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+     "published_utc": "2026-12-10T18:59:39+00:00"
+    },
+    {
+     "rank": 24,
+     "title": "Looking back at the career of American Pie singer Don McLean",
+     "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+     "published_utc": "2026-12-10T22:16:10+00:00"
+    },
+    {
+     "rank": 25,
+     "title": "Cubans' mental health at breaking point as US blockade bites",
+     "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+     "published_utc": "2026-12-11T06:03:06+00:00"
+    },
+    {
+     "rank": 26,
+     "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+     "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+     "published_utc": "2026-12-10T21:37:53+00:00"
+    },
+    {
+     "rank": 27,
+     "title": "Eritreans flee to the mountains as military call-up intensifies",
+     "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+     "published_utc": "2026-12-11T08:02:42+00:00"
+    },
+    {
+     "rank": 28,
+     "title": "Africa's $10bn startup boom in question as firms close shop",
+     "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+     "published_utc": "2026-12-11T04:57:17+00:00"
+    },
+    {
+     "rank": 29,
+     "title": "Who is Time Person of The Year Dario Amodei?",
+     "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+     "published_utc": "2026-12-11T04:44:15+00:00"
+    },
+    {
+     "rank": 30,
+     "title": "How much crime is there on the New York City subway?",
+     "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+     "published_utc": "2026-12-10T16:46:44+00:00"
+    },
+    {
+     "rank": 32,
+     "title": "What can Germany's far-right AfD do with its new power in east?",
+     "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+     "published_utc": "2026-12-10T16:12:12+00:00"
+    }
+   ]
+  },
+  {
+   "source": "Al Jazeera",
+   "scale_hint": "Monde",
+   "status": "ok",
+   "items": [
+    {
+     "rank": 1,
+     "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+     "summary": "Kozo Tashima expresses concern for FIFA's future should president Gianni Infantino be re-elected in the March election.",
+     "published_utc": "2026-12-11T09:21:52+00:00"
+    },
+    {
+     "rank": 2,
+     "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+     "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+     "published_utc": "2026-12-11T09:13:11+00:00"
+    },
+    {
+     "rank": 3,
+     "title": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
+     "summary": "Tyson Fury and Anthony Joshua are past their prime, but the British heavyweights still present a compelling match-up.",
+     "published_utc": "2026-12-11T09:04:11+00:00"
+    },
+    {
+     "rank": 4,
+     "title": "US chip controls are alienating allies rather than containing China",
+     "summary": "Washington's efforts to curb China's technological rise are exposing deep divisions at home and abroad.",
+     "published_utc": "2026-12-11T08:30:44+00:00"
+    },
+    {
+     "rank": 5,
+     "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+     "summary": "Residents are trapped in Port-au-Prince's Carrefour as troops battle armed gangs.",
+     "published_utc": "2026-12-11T08:27:52+00:00"
+    },
+    {
+     "rank": 6,
+     "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+     "summary": "A 'seven-minute war' could bring countries to a standstill, leaving governments powerless to intervene.",
+     "published_utc": "2026-12-11T08:21:20+00:00"
+    },
+    {
+     "rank": 7,
+     "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+     "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
+     "published_utc": "2026-12-11T07:59:56+00:00"
+    },
+    {
+     "rank": 8,
+     "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+     "summary": "Anticipation rises in Catalonia, where Puigdemont will receive a hero's welcome, but not all welcome his homecoming.",
+     "published_utc": "2026-12-11T07:56:26+00:00"
+    },
+    {
+     "rank": 9,
+     "title": "Thousands of migrant children were detained in Europe, some alone",
+     "summary": "Report says more than 23,000 were held over a five-year period, raising alarm among human rights groups.",
+     "published_utc": "2026-12-11T06:33:16+00:00"
+    },
+    {
+     "rank": 10,
+     "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+     "summary": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi's alleged transnational crimes.",
+     "published_utc": "2026-12-11T05:20:11+00:00"
+    },
+    {
+     "rank": 11,
+     "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+     "summary": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
+     "published_utc": "2026-12-11T05:11:05+00:00"
+    },
+    {
+     "rank": 12,
+     "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+     "summary": "Yemen's government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
+     "published_utc": "2026-12-11T05:04:56+00:00"
+    },
+    {
+     "rank": 13,
+     "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
+     "summary": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka'ak al-Quds bakers.",
+     "published_utc": "2026-12-11T05:04:08+00:00"
+    },
+    {
+     "rank": 14,
+     "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+     "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
+     "published_utc": "2026-12-11T05:02:53+00:00"
+    },
+    {
+     "rank": 15,
+     "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+     "summary": "Al Jazeera’s Alan Fisher explains what Gadi Eisenkot’s leadership could mean for US-Israel ties.",
+     "published_utc": "2026-12-11T04:59:58+00:00"
+    },
+    {
+     "rank": 16,
+     "title": "Will the US government shut down? Here’s what to know",
+     "summary": "Congressional leaders hustle to avert a government shutdown before the Friday deadline.",
+     "published_utc": "2026-12-11T04:26:04+00:00"
+    },
+    {
+     "rank": 17,
+     "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+     "summary": "Claude creator says cataclysmic risks from misalignment and automated AI development have risen since August.",
+     "published_utc": "2026-12-11T04:18:58+00:00"
+    },
+    {
+     "rank": 18,
+     "title": "US House votes again to end war on Iran, with support of four Republicans",
+     "summary": "Four Republicans join Democrats in backing the measure as lawmakers also push to cut funding for the war.",
+     "published_utc": "2026-12-11T04:16:11+00:00"
+    },
+    {
+     "rank": 19,
+     "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+     "summary": "Prime minister survives parliamentary no-confidence vote with the backing of 346 lawmakers.",
+     "published_utc": "2026-12-11T03:25:55+00:00"
+    },
+    {
+     "rank": 20,
+     "title": "Netanyahu is out. So what’s next for Palestinians?",
+     "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+     "published_utc": "2026-12-11T02:45:56+00:00"
+    },
+    {
+     "rank": 21,
+     "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+     "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+     "published_utc": "2026-12-11T02:23:25+00:00"
+    },
+    {
+     "rank": 22,
+     "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+     "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
+     "published_utc": "2026-12-11T02:04:58+00:00"
+    },
+    {
+     "rank": 23,
+     "title": "US lawmakers blast Nvidia CEO after classified hearing",
+     "summary": "US lawmakers react after grilling Nvidia CEO Jensen Huang in a nearly three-hour, closed-door hearing.",
+     "published_utc": "2026-12-11T01:50:51+00:00"
+    },
+    {
+     "rank": 24,
+     "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+     "summary": "Sindarov secured the title with a game to spare in the 14-game match against Gukesh Dommaraju of India.",
+     "published_utc": "2026-12-11T01:42:30+00:00"
+    },
+    {
+     "rank": 25,
+     "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+     "summary": "Jensen Huang's third appearance before US Congress receives cool reaction from lawmakers.",
+     "published_utc": "2026-12-11T01:34:40+00:00"
+    }
+   ]
+  }
+ ]
+}
